@@ -1,1 +1,1 @@
-install.packages(c("readr", "ggplot2", "dplyr", "patchwork", "tidyr"))
+install.packages(c("tidyverse", "Lock5Data", "cowplot", "patchwork"))
