@@ -2,7 +2,7 @@
 An AZDSC Lesson that introduces R and Jupyter Notebook by Analyzing Roller Coaster Data
 ## Open Through Binder:
 
-[![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/AZDataSciCorps/Introduction-to-R-and-Jupyter-Notebooks---The-Taylor-Swift-Effect-Investigation/HEAD?urlpath=%2Fdoc%2Ftree%2FIntroduction+to+R+and+Jupyter+Notebooks+by+Analyzing+the+Taylor+Swift+Effect.ipynb)
+[![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/AZDataSciCorps/Introduction-to-R-and-Jupyter-Notebook-by-Analyzing-Roller-Coaster-Data/HEAD?urlpath=%2Fdoc%2Ftree%2FIntroduction+to+R+and+Jupyter+Notebooks+by+Analyzing+Roller+Coaster+Data.ipynb)
 
 This repo contains R Jupyter notebooks and an `install.R` file for Binder.  
 Run the notebook in the Binder environment to see outputs and reproduce results.
